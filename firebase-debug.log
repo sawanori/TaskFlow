@@ -1,0 +1,112 @@
+[debug] [2026-01-15T23:33:07.048Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-15T23:33:07.050Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-15T23:33:07.050Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-15T23:33:07.050Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-15T23:33:07.059Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-15T23:33:07.060Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-15T23:33:07.127Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-15T23:33:07.127Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-15T23:33:07.127Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-15T23:33:07.127Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-15T23:33:07.128Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-15T23:33:07.128Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-15T23:33:07.129Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-15T23:33:07.129Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T01:10:59.265Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T01:10:59.267Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T01:10:59.267Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T01:10:59.267Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T01:10:59.276Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T01:10:59.277Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T01:10:59.346Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T01:10:59.346Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T01:10:59.347Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T01:10:59.347Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T01:10:59.348Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T01:10:59.348Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T01:10:59.348Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T01:10:59.348Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T01:41:29.722Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T01:41:29.723Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T01:41:29.723Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T01:41:29.723Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T01:41:29.732Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T01:41:29.733Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T01:41:29.805Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T01:41:29.805Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T01:41:29.805Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T01:41:29.806Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T01:41:29.810Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T01:41:29.811Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T01:41:29.811Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T01:41:29.811Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:12:09.750Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:12:09.751Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:12:09.751Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:12:09.751Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:12:09.760Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:12:09.760Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:12:09.848Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:12:09.849Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:12:09.849Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:12:09.849Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:12:09.882Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:12:09.882Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:12:09.882Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:12:09.882Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:38:57.225Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:38:57.226Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:38:57.352Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:38:57.352Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:38:57.352Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:38:57.353Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:38:57.455Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:38:57.455Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:38:57.456Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:38:57.456Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:38:57.459Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:38:57.459Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:38:57.460Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:38:57.460Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:40:17.771Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:40:17.773Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:40:17.856Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:40:17.856Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:40:17.856Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:40:17.856Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:40:17.956Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:40:17.956Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:40:17.956Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:40:17.956Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:40:17.958Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:40:17.958Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:40:17.958Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:40:17.959Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:41:42.643Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:41:42.644Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:41:42.715Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:41:42.715Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:41:42.715Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:41:42.715Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:41:42.809Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:41:42.809Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:41:42.810Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:41:42.810Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:41:42.813Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:41:42.813Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T02:41:42.813Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T02:41:42.813Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T03:02:03.979Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T03:02:03.980Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T03:02:03.981Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T03:02:03.981Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T03:02:03.990Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T03:02:03.990Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T03:02:04.086Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T03:02:04.086Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T03:02:04.086Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T03:02:04.086Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T03:02:04.088Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T03:02:04.088Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
+[debug] [2026-01-16T03:02:04.089Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-16T03:02:04.089Z] > authorizing via signed-in user (snp.inc.info@gmail.com)
